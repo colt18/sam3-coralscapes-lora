@@ -1,0 +1,42 @@
+class,iou_pct
+turbinaria,93.76
+crown of thorn,85.10
+pocillopora alive,84.71
+human,82.94
+background,82.84
+sea cucumber,81.98
+meandering alive,81.84
+other coral bleached,81.63
+sand,80.95
+millepora,79.51
+transect line,78.91
+massive/meandering alive,78.10
+transect tools,77.70
+massive/meandering bleached,75.94
+rubble,70.82
+fish,69.56
+meandering bleached,69.49
+algae covered substrate,66.21
+dark,63.45
+table acropora alive,62.95
+clam,61.27
+sea urchin,59.03
+unknown hard substrate,58.67
+seagrass,56.84
+other coral alive,55.95
+branching dead,54.65
+acropora alive,53.72
+anemone,45.78
+branching bleached,45.71
+sponge,42.54
+stylophora alive,39.80
+other animal,39.27
+meandering dead,38.74
+branching alive,30.29
+massive/meandering dead,26.12
+dead clam,23.87
+trash,17.55
+table acropora dead,15.27
+other coral dead,7.22
+mIoU,59.50
+Pixel Accuracy,82.97

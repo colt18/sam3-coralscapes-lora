@@ -1,0 +1,17 @@
+lora:
+  rank: 32
+  alpha: 64
+  dropout: 0.1
+  target_modules:
+    - q_proj
+    - k_proj
+    - v_proj
+    - o_proj      # NOTE: SAM3 HF uses o_proj, NOT out_proj
+    - fc1
+    - fc2
+  bias: none
+
+  # Informational (PEFT applies to all matching layers automatically)
+  # vision_encoder: 192 linear layers matched
+  # text_encoder:   120 linear layers matched
+  # mask_decoder:    32 linear layers matched

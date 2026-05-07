@@ -1,0 +1,27 @@
+data:
+  dataset: "EPFL-ECEO/coralscapes"
+  crop_size: [1024, 1024]
+  augment: true
+
+prompt:
+  use_text: true
+  use_box: true
+  use_point: true
+  max_prompts_per_image: 8
+  min_mask_area_px: 256
+
+dataloader:
+  num_workers: 4
+  pin_memory: true
+  persistent_workers: true
+
+sliding_window:
+  crop_size: [1024, 1024]
+  overlap_ratio: 0.5
+  num_classes: 40
+
+subsets:
+  smoke: 10
+  debug: 152      # ~10% of train
+  validation: 455 # ~30% of train
+  full: null      # entire dataset

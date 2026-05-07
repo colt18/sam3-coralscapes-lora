@@ -1,0 +1,42 @@
+class_id,class_name,iou
+1,seagrass,0.0000
+2,trash,0.0000
+3,other coral dead,0.0000
+4,other coral bleached,0.0000
+5,sand,0.0823
+6,other coral alive,0.0041
+7,human,0.7099
+8,transect tools,0.0000
+9,fish,0.4079
+10,algae covered substrate,0.0000
+11,other animal,0.0000
+12,unknown hard substrate,0.0093
+13,background,0.4100
+14,dark,0.0440
+15,transect line,0.3524
+16,massive/meandering bleached,0.0000
+17,massive/meandering alive,0.0000
+18,rubble,0.0019
+19,branching bleached,0.0000
+20,branching dead,0.0265
+21,millepora,0.0000
+22,branching alive,0.0000
+23,massive/meandering dead,0.0000
+24,clam,0.0000
+25,acropora alive,0.0000
+26,sea cucumber,0.0000
+27,turbinaria,0.0000
+28,table acropora alive,0.0000
+29,sponge,0.0000
+30,anemone,0.0000
+31,pocillopora alive,0.0000
+32,table acropora dead,0.0000
+33,meandering bleached,0.0000
+34,stylophora alive,0.0000
+35,sea urchin,0.0000
+36,meandering alive,0.0000
+37,meandering dead,0.0000
+38,crown of thorn,0.0000
+39,dead clam,0.0000
+,mIoU,0.0525
+,pixel_accuracy,0.3135

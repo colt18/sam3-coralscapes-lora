@@ -1,0 +1,34 @@
+training:
+  batch_size: 2
+  gradient_accumulation_steps: 4
+  num_epochs: 80
+  learning_rate: 5.0e-5
+  min_lr: 1.0e-7
+  warmup_epochs: 5
+  weight_decay: 0.01
+  mixed_precision: true
+  crop_size: 1024
+  checkpoint_every_n_epochs: 10
+  early_stopping_patience: 20
+  use_wandb: false
+
+semantic_head:
+  in_channels: 256
+  num_classes: 40
+  hidden_channels: 128
+
+loss:
+  ce_weight: 1.0
+  dice_weight: 0.5
+  ignore_index: 0
+  class_weights_path: configs/class_weights.json
+
+wandb:
+  project: sam3-coralscapes-lora
+  entity: omersoylemez
+  run_name: phase7-yolB-improved-30pct
+
+dataloader:
+  num_workers: 4
+  pin_memory: true
+  persistent_workers: true

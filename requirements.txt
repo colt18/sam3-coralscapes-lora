@@ -1,0 +1,14 @@
+torch>=2.1
+torchvision
+transformers>=4.45
+peft>=0.10
+datasets
+accelerate
+wandb
+pyyaml
+pillow
+numpy
+scikit-image
+matplotlib
+tqdm
+jupyter

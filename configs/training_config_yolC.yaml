@@ -1,0 +1,33 @@
+training:
+  batch_size: 1
+  gradient_accumulation_steps: 8
+  num_epochs: 50
+  learning_rate: 5.0e-5
+  weight_decay: 0.01
+  warmup_steps: 500
+  mixed_precision: true
+  crop_size: [1024, 1024]
+  checkpoint_every_n_epochs: 5
+  early_stopping_patience: 15
+  use_wandb: false
+
+semantic_head:
+  in_channels: 256
+  num_classes: 40
+  hidden_channels: 128
+
+loss:
+  binary_weight: 0.5
+  semantic_weight: 1.0
+  num_classes: 40
+  ignore_index: 0
+  use_class_weights: true
+
+wandb:
+  project: sam3-coralscapes-lora
+  entity: omersoylemez
+
+dataloader:
+  num_workers: 4
+  pin_memory: true
+  persistent_workers: true
